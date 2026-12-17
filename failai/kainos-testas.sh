@@ -1,4 +1,4 @@
-IN=$(./kaina.sh 0)
+IN=$(./failai/kaina.sh 0)
 if [[ IN == 0 ]]; then
   	echo "Nepavyko 0: $IN" # Tikrinu ar pats testas veikia
 else
@@ -7,7 +7,7 @@ else
 fi
 
 # --- check 2 ---
-IN=$(./kaina.sh 30)
+IN=$(./failai/kaina.sh 30)
 if [[ IN == 30 ]]; then
   	echo "Nepavyko 30: $IN"
 else
@@ -16,7 +16,7 @@ else
 fi
 
 # --- check 2 ---
-IN=$(./kaina.sh 31)
+IN=$(./failai/kaina.sh 31)
 if [[ IN == 31 ]]; then
   	echo "Nepavyko 31: $IN"
 else
@@ -25,7 +25,7 @@ else
 fi
 
 # --- check 2 ---
-IN=$(./kaina.sh 120)
+IN=$(./failai/kaina.sh 120)
 if [[ IN == 120 ]]; then
   	echo "Nepavyko 120: $IN"
 else
@@ -34,7 +34,7 @@ else
 fi
 
 # --- check 2 ---
-IN=$(./kaina.sh 121)
+IN=$(./failai/kaina.sh 121)
 if [[ IN == 121 ]]; then
   	echo "Nepavyko 121: $IN"
 else
@@ -42,7 +42,7 @@ else
   	KLAIDA=$((KLAIDA + 1))
 fi
 
-IN=$(./kaina.sh )
+IN=$(./failai/kaina.sh )
 if [[ IN == $0 ]]
 	echo "Nepavyko tuscias: $IN"
 else
